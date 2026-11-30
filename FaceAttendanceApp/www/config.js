@@ -1,0 +1,1 @@
+window.API_URL = "https://iot-projects.eweb.org.in/Face_attendance/api.php";

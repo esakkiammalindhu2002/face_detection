@@ -1,0 +1,8 @@
+{
+	"appId": "com.faceattendance.app",
+	"appName": "Face Attendance",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	}
+}
